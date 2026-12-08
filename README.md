@@ -2,17 +2,17 @@
 
 ## Overview
 
-This repository hosts R code relevant to the article "Modal Color Theory" in the *Journal of Music Theory* 69/1 (2025): 1-49.
+This repository hosts R code relevant to the article "[Modal Color Theory](https://doi.org/10.1215/00222909-11595194)" in the *Journal of Music Theory* 69/1 (2025): 1-49.
 The code is frozen as of April 2025 and should correspond to the comments made in the print version of that article.
 
-However, I'd strongly encourage you to use the package [musicMCT](https://satbq.github.io/musicMCT/) instead. That package 
+However, I'd strongly encourage you to use the package [musicMCT](https://musicmct.paulsherrill.net/) instead. That package 
 includes documentation, explanatory vignettes, and ongoing development of new features.
 
 The main value of this repository (`modalcolortheory`) aside from compatibility with the *JMT* article's text is that it
 hosts the files representative_scales.rds, representative_signvectors.rds, and color_adjacencies.rds. Because these are large, they need
 to remain separate from the package `musicMCT` and so they're staying in this repository.
 
-Otherwise, `musicMCT` is better to use in pretty much every way. And do check out its [intro vignette](https://satbq.github.io/musicMCT/articles/musicMCT.html),
+Otherwise, `musicMCT` is better to use in pretty much every way. And do check out its [intro vignette](https://musicmct.paulsherrill.net/articles/musicMCT.html),
 too!
 
 
@@ -39,6 +39,8 @@ too!
 [View **Supplementary Figure 4** on YouTube](https://www.youtube.com/shorts/d4wlD7uL6xY): Rotating sphere of tetrachords, colored according to brightness ratio
 
 ## Format of the datasets
+
+The files discussed below are saved in the RDS file format, which is how R stores data for internal use. The same data is also available as a compressed archive of CSV files (mct_arrangements.7z). You might prefer this if you want to work with the hyperplane arrangements with software other than R.
 
 ### color_adjacencies.rds
 
